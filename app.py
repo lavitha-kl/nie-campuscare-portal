@@ -9,6 +9,7 @@ import uuid
 
 app = Flask(__name__)
 app.secret_key = 'nie_mysuru_secret_key'
+# CI/CD live demo check - build 1
 
 UPLOAD_FOLDER = os.path.join('static', 'uploads')
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)

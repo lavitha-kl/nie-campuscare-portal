@@ -47,6 +47,8 @@ def init_db():
     conn.commit()
     conn.close()
 
+init_db()
+
 def get_all_complaints():
     conn = sqlite3.connect('complaints.db')
     c = conn.cursor()
